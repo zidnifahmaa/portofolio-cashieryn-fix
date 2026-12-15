@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 956" fill="none" font-family="'Inter', 'Plus Jakarta Sans', sans-serif">
+  <rect width="440" height="956" fill="#F8FAFC"/>
+  <!-- Status bar -->
+  <text x="28" y="34" font-size="13" font-weight="600" fill="#0F172A">09:41</text>
+  <rect x="162" y="14" width="116" height="28" rx="14" fill="#0F172A"/>
+  <text x="330" y="34" font-size="12" font-weight="500" fill="#475569">Sinyal • 100%</text>
+  
+  <text x="28" y="82" font-family="'Plus Jakarta Sans', sans-serif" font-size="24" font-weight="800" fill="#0B2A6F">Dasbor Usaha</text>
+  <text x="28" y="104" font-size="12" fill="#64748B">Rabu, 28 Okt 2026 · Pantauan Real-Time</text>
+  <circle cx="392" cy="76" r="20" fill="#DBEAFE"/>
+  <text x="392" y="81" text-anchor="middle" font-size="13" font-weight="700" fill="#1D4ED8">MZ</text>
+
+  <!-- Info Toko -->
+  <rect x="28" y="122" width="384" height="44" rx="12" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="44" y="149" font-size="13" font-weight="600" fill="#0B2A6F">Toko: Kasir Toko</text>
+  <text x="260" y="149" font-size="12" font-weight="500" fill="#1D4ED8">Pemilik: Mas Zidni</text>
+
+  <!-- Omzet & Pengeluaran -->
+  <rect x="28" y="180" width="186" height="96" rx="14" fill="#1D4ED8"/>
+  <text x="44" y="204" font-size="12" fill="#DBEAFE">Omzet hari ini</text>
+  <text x="44" y="236" font-family="'Plus Jakarta Sans', sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">Rp 3.730.000</text>
+  <text x="44" y="260" font-size="11" fill="#93C5FD">▲ Naik 12% dari kemarin</text>
+
+  <rect x="226" y="180" width="186" height="96" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="242" y="204" font-size="12" fill="#64748B">Pengeluaran toko</text>
+  <text x="242" y="236" font-family="'Plus Jakarta Sans', sans-serif" font-size="22" font-weight="800" fill="#0F172A">Rp 520.000</text>
+  <text x="242" y="260" font-size="11" fill="#64748B">3 catatan operasional</text>
+
+  <!-- Sisa Stok -->
+  <rect x="28" y="290" width="384" height="156" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="44" y="315" font-size="12" font-weight="600" fill="#64748B">Sisa stok katalog</text>
+  <text x="44" y="344" font-family="'Plus Jakarta Sans', sans-serif" font-size="22" font-weight="800" fill="#0B2A6F">1.240 item</text>
+  <rect x="274" y="302" width="122" height="26" rx="13" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="335" y="319" text-anchor="middle" font-size="11" font-weight="700" fill="#DC2626">6 hampir habis</text>
+
+  <text x="44" y="376" font-size="13" fill="#0F172A">Gula Pasir 1 kg</text>
+  <rect x="220" y="366" width="110" height="8" rx="4" fill="#E2E8F0"/>
+  <rect x="220" y="366" width="88" height="8" rx="4" fill="#2563EB"/>
+  <text x="344" y="376" font-size="12" font-weight="600" fill="#475569">Sisa 15</text>
+
+  <text x="44" y="403" font-size="13" fill="#0F172A">Minyak Goreng 1 L</text>
+  <rect x="220" y="393" width="110" height="8" rx="4" fill="#E2E8F0"/>
+  <rect x="220" y="393" width="52" height="8" rx="4" fill="#F59E0B"/>
+  <text x="344" y="403" font-size="12" font-weight="600" fill="#475569">Sisa 8</text>
+
+  <text x="44" y="430" font-size="13" fill="#0F172A">Telur Ayam 1 kg</text>
+  <rect x="220" y="420" width="110" height="8" rx="4" fill="#E2E8F0"/>
+  <rect x="220" y="420" width="28" height="8" rx="4" fill="#DC2626"/>
+  <text x="344" y="430" font-size="12" font-weight="600" fill="#DC2626">Sisa 4</text>
+
+  <!-- Grafik 7 Hari -->
+  <text x="28" y="476" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="700" fill="#0B2A6F">Tren Omzet 7 Hari Terakhir</text>
+  <rect x="42" y="610" width="32" height="82" rx="6" fill="#BFDBFE"/>
+  <rect x="96" y="585" width="32" height="107" rx="6" fill="#BFDBFE"/>
+  <rect x="150" y="600" width="32" height="92" rx="6" fill="#BFDBFE"/>
+  <rect x="204" y="560" width="32" height="132" rx="6" fill="#93C5FD"/>
+  <rect x="258" y="575" width="32" height="117" rx="6" fill="#93C5FD"/>
+  <rect x="312" y="542" width="32" height="150" rx="6" fill="#60A5FA"/>
+  <rect x="366" y="526" width="32" height="166" rx="6" fill="#1D4ED8"/>
+  <text x="58" y="712" text-anchor="middle" font-size="11" fill="#64748B">Kam</text>
+  <text x="112" y="712" text-anchor="middle" font-size="11" fill="#64748B">Jum</text>
+  <text x="166" y="712" text-anchor="middle" font-size="11" fill="#64748B">Sab</text>
+  <text x="220" y="712" text-anchor="middle" font-size="11" fill="#64748B">Min</text>
+  <text x="274" y="712" text-anchor="middle" font-size="11" fill="#64748B">Sen</text>
+  <text x="328" y="712" text-anchor="middle" font-size="11" fill="#64748B">Sel</text>
+  <text x="382" y="712" text-anchor="middle" font-size="11" font-weight="700" fill="#1D4ED8">Rab</text>
+
+  <!-- NEW V2: Kartu Laba Otomatis (Harga Jual - Modal) -->
+  <rect x="28" y="732" width="384" height="124" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.2"/>
+  <text x="44" y="754" font-size="11" font-weight="700" fill="#047857">LABA OTOMATIS (HARGA JUAL − MODAL)</text>
+  <text x="396" y="754" text-anchor="end" font-size="11" font-weight="700" fill="#1D4ED8">Detail →</text>
+
+  <rect x="42" y="766" width="172" height="76" rx="10" fill="#FFFFFF" stroke="#D1FAE5"/>
+  <text x="54" y="786" font-size="11" font-weight="600" fill="#475569">Laba kotor</text>
+  <text x="54" y="812" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#0F172A">Rp 1.640.000</text>
+  <text x="54" y="831" font-size="10" fill="#64748B">Jual − Modal (HPP)</text>
+
+  <rect x="226" y="766" width="172" height="76" rx="10" fill="#FFFFFF" stroke="#A7F3D0"/>
+  <text x="238" y="786" font-size="11" font-weight="600" fill="#047857">Laba bersih</text>
+  <text x="238" y="812" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#16A34A">Rp 1.120.000</text>
+  <text x="238" y="831" font-size="10" fill="#64748B">Laba kotor − Biaya</text>
+
+  <!-- Bottom Nav -->
+  <rect x="0" y="876" width="440" height="80" fill="#FFFFFF"/>
+  <line x1="0" y1="876" x2="440" y2="876" stroke="#E2E8F0"/>
+  <text x="55" y="932" text-anchor="middle" font-size="12" font-weight="700" fill="#1D4ED8">● Beranda</text>
+  <text x="165" y="932" text-anchor="middle" font-size="12" fill="#64748B">Laporan</text>
+  <text x="275" y="932" text-anchor="middle" font-size="12" fill="#64748B">Dana</text>
+  <text x="385" y="932" text-anchor="middle" font-size="12" fill="#64748B">Pengaturan</text>
+
+</svg>

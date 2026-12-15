@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 956" fill="none" font-family="'Inter', 'Plus Jakarta Sans', sans-serif">
+  <rect width="440" height="956" fill="#F8FAFC"/>
+  <!-- Status bar -->
+  <text x="28" y="34" font-size="13" font-weight="600" fill="#0F172A">09:41</text>
+  <rect x="162" y="14" width="116" height="28" rx="14" fill="#0F172A"/>
+  <text x="330" y="34" font-size="12" font-weight="500" fill="#475569">Sinyal • 100%</text>
+  
+  <text x="28" y="82" font-family="'Plus Jakarta Sans', sans-serif" font-size="24" font-weight="800" fill="#0B2A6F">Dana Operasional</text>
+  <text x="28" y="104" font-size="12" fill="#64748B">Pisahkan kas toko dari uang pribadi pemilik</text>
+
+  <!-- Kartu Saldo -->
+  <rect x="28" y="124" width="384" height="132" rx="16" fill="#0B2A6F"/>
+  <text x="48" y="154" font-size="12" fill="#93C5FD">SALDO DANA TOKO AKTIF</text>
+  <text x="48" y="196" font-family="'Plus Jakarta Sans', sans-serif" font-size="30" font-weight="800" fill="#FFFFFF">Rp 14.250.000</text>
+  <text x="48" y="232" font-size="12" fill="#DBEAFE">Uang Pribadi dicatat terpisah: +Rp 2.000.000</text>
+
+  <!-- Segmen Dana Toko | Uang Pribadi -->
+  <rect x="28" y="274" width="384" height="46" rx="12" fill="#DBEAFE"/>
+  <rect x="32" y="278" width="188" height="38" rx="10" fill="#1D4ED8"/>
+  <text x="126" y="302" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">Dana Toko</text>
+  <text x="316" y="302" text-anchor="middle" font-size="13" font-weight="700" fill="#1D4ED8">Uang Pribadi</text>
+
+  <text x="28" y="344" font-size="11" fill="#475569">Uang Pribadi hanya untuk tambah modal &amp; tidak mencampuri laba toko.</text>
+
+  <!-- Chips Kategori -->
+  <rect x="28" y="366" width="82" height="36" rx="18" fill="#1D4ED8"/>
+  <text x="69" y="389" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">Listrik</text>
+  <rect x="118" y="366" width="74" height="36" rx="18" fill="#FFFFFF" stroke="#BFDBFE"/>
+  <text x="155" y="389" text-anchor="middle" font-size="12" font-weight="600" fill="#1D4ED8">Gaji</text>
+  <rect x="200" y="366" width="92" height="36" rx="18" fill="#FFFFFF" stroke="#BFDBFE"/>
+  <text x="246" y="389" text-anchor="middle" font-size="12" font-weight="600" fill="#1D4ED8">Restock</text>
+  <rect x="300" y="366" width="92" height="36" rx="18" fill="#FFFFFF" stroke="#BFDBFE"/>
+  <text x="346" y="389" text-anchor="middle" font-size="12" font-weight="600" fill="#1D4ED8">Lainnya</text>
+
+  <rect x="28" y="420" width="384" height="48" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="44" y="449" font-size="12" fill="#64748B">Nominal pengeluaran</text>
+  <text x="396" y="450" text-anchor="end" font-size="16" font-weight="800" fill="#0B2A6F">Rp 350.000</text>
+
+  <rect x="28" y="482" width="384" height="48" rx="12" fill="#1D4ED8"/>
+  <text x="220" y="511" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Simpan Pencatatan</text>
+
+  <text x="28" y="568" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="700" fill="#0B2A6F">Riwayat Terbaru</text>
+
+  <rect x="28" y="586" width="384" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="44" y="612" font-size="14" font-weight="700" fill="#0F172A">Listrik toko</text>
+  <text x="44" y="632" font-size="11" fill="#64748B">27 Okt · Dana Toko</text>
+  <text x="396" y="622" text-anchor="end" font-size="14" font-weight="700" fill="#DC2626">−Rp 350.000</text>
+
+  <rect x="28" y="658" width="384" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="44" y="684" font-size="14" font-weight="700" fill="#0F172A">Tambah modal laci</text>
+  <text x="44" y="704" font-size="11" fill="#64748B">25 Okt · Dari Uang Pribadi</text>
+  <text x="396" y="694" text-anchor="end" font-size="14" font-weight="700" fill="#16A34A">+Rp 2.000.000</text>
+
+  <!-- NEW V2 Banner Berhasil Disimpan -->
+  <rect x="28" y="806" width="384" height="48" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="44" y="835" font-size="13" font-weight="700" fill="#047857">✓ Pencatatan dana toko berhasil disimpan</text>
+
+  <rect x="0" y="876" width="440" height="80" fill="#FFFFFF"/>
+  <line x1="0" y1="876" x2="440" y2="876" stroke="#E2E8F0"/>
+  <text x="55" y="932" text-anchor="middle" font-size="12" fill="#64748B">Beranda</text>
+  <text x="165" y="932" text-anchor="middle" font-size="12" fill="#64748B">Laporan</text>
+  <text x="275" y="932" text-anchor="middle" font-size="12" font-weight="700" fill="#1D4ED8">● Dana</text>
+  <text x="385" y="932" text-anchor="middle" font-size="12" fill="#64748B">Pengaturan</text>
+
+</svg>

@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cashieryn Portfolio — Muhammad Zidni Fahma Nabbaha</title>
+  <meta name="description" content="Portofolio Studi Kasus UI/UX Design Thinking Cashieryn — Aplikasi Kasir & Manajemen Keuangan UMKM oleh Muhammad Zidni Fahma Nabbaha (254311042) & Kelompok 1 Politeknik Negeri Madiun." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- FIXED TOP NAVBAR (Gonceng transparent-to-glass scroll style, swapping logo.svg -> LogoWithText.svg) -->
+  <nav class="site-nav" id="site-nav" aria-label="Navigasi Utama">
+    <div class="container nav-row">
+      <a href="#hero" class="nav-brand">
+        <img id="nav-logo-img" src="assets/logo.svg" alt="Cashieryn" style="height: 40px; width: auto;" />
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#empathize">Empathize</a></li>
+        <li><a href="#define">Define</a></li>
+        <li><a href="#ideate">Ideate</a></li>
+        <li><a href="#prototype">Prototype</a></li>
+        <li><a href="#test">Test</a></li>
+        <li><a href="#refleksi">Refleksi</a></li>
+      </ul>
+
+      <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Buka menu navigasi" aria-expanded="false">☰</button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <a href="#profil">Profil Proyek</a>
+      <a href="#empathize">1. Empathize</a>
+      <a href="#define">2. Define</a>
+      <a href="#ideate">3. Ideate</a>
+      <a href="#prototype">4. Prototype</a>
+      <a href="#test">5. Test</a>
+      <a href="#refleksi">6. Refleksi &amp; Creator</a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION (Gonceng style: full-viewport dark gradient + LogoWithTextPutih.svg + 2 pill CTAs + 4 updated v2 phone screens) -->
+  <section id="hero" class="hero">
+    <div class="hero-blob hero-blob-1" aria-hidden="true"></div>
+    <div class="hero-blob hero-blob-2" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="hero-header reveal">
+        <div class="hero-meta-pill">
+          <span>UAS Perancangan UI/UX · Politeknik Negeri Madiun · Muhammad Zidni F. N. (254311042)</span>
+        </div>
+
+        <h1 style="display: flex; justify-content: center; margin-bottom: 1.35rem;">
+          <img src="assets/LogoWithTextPutih.svg" alt="Cashieryn" style="height: clamp(82px, 13vw, 138px); width: auto;" />
+        </h1>
+
+        <p class="hero-text">
+          Solusi Kasir Digital &amp; Keuangan UMKM — Sinkronisasi Stok Otomatis, Laba Bersih Otomatis dari Selisih Harga Jual &amp; Modal, Pemisahan Dana Toko vs Uang Pribadi, serta Rekonsiliasi Shift Transparan.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#prototype" class="btn btn-primary-hero">Coba Prototype</a>
+          <a href="https://www.figma.com/design/CLqol2wwkQ0I2tN4CburuG/254311042_Muhammad-Zidni-Fahma-Nabbaha?node-id=28-113&p=f" target="_blank" rel="noopener noreferrer" class="btn btn-glass-hero">Kunjungi Projek ↗</a>
+        </div>
+      </div>
+
+      <!-- 4 Fresh V2 Phone Mockups (reflecting latest 105-frame updates: Laba Otomatis, Notif Simpan, Dana Terpisah, Rekonsiliasi Shift) -->
+      <div class="hero-showcase reveal">
+        <button type="button" class="phone-frame" data-lightbox="assets/hero-1-dasbor.svg" data-caption="04.01 · Dasbor Usaha Terbaru (Dilengkapi Kartu Laba Kotor & Laba Bersih Otomatis)">
+          <img src="assets/hero-1-dasbor.svg" alt="04.01 Dasbor Usaha dengan Kartu Laba Otomatis" />
+        </button>
+        <button type="button" class="phone-frame" data-lightbox="assets/hero-2-kasir.svg" data-caption="10.16 · Transaksi Kasir 1 Layar (Potong Stok Real-Time, Kembalian Otomatis, & Notifikasi Simpan)">
+          <img src="assets/hero-2-kasir.svg" alt="10.16 Kasir dan Keranjang dengan Notifikasi Berhasil Disimpan" />
+        </button>
+        <button type="button" class="phone-frame" data-lightbox="assets/hero-3-dana.svg" data-caption="05.10 · Pemisahan Dana Toko vs Uang Pribadi + Konfirmasi Berhasil Disimpan">
+          <img src="assets/hero-3-dana.svg" alt="05.10 Pemisahan Dana Toko dan Uang Pribadi" />
+        </button>
+        <button type="button" class="phone-frame" data-lightbox="assets/hero-4-tutup-kasir.svg" data-caption="12.01 · Rekonsiliasi Tutup Kasir (Alert Selisih Tunai Fisik, Alasan Wajib, & Hitung Ulang)">
+          <img src="assets/hero-4-tutup-kasir.svg" alt="12.01 Tutup Kasir dan Rekonsiliasi Selisih" />
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- OVERVIEW & "KENAPA CASHIERYN?" (Gonceng 2-Band Overview + Profil Proyek & Tim Kelompok 1) -->
+  <section id="profil">
+    <div class="section">
+      <div class="container">
+        <div class="reveal">
+          <h2 class="overview-headline">Cepat, Akurat, <span class="text-primary">Transparan.</span></h2>
+          <p class="overview-lead">
+            <strong>Cashieryn</strong> dirancang untuk menjawab masalah klasik pelaku UMKM: stok barang habis tanpa jejak kas yang pas, uang operasional toko tercampur uang pribadi pemilik, serta rumitnya menghitung laba bersih harian.
+          </p>
+        </div>
+
+        <div class="grid-responsive reveal">
+          <div class="card meta-card">
+            <div class="meta-icon blue" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <div>
+              <div class="meta-label">Mahasiswa · NIM · Kelas</div>
+              <div class="meta-val">Muhammad Zidni F. N. · 254311042 · TRPL 3B</div>
+            </div>
+          </div>
+
+          <div class="card meta-card">
+            <div class="meta-icon indigo" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <div class="meta-label">Dosen Pengampu</div>
+              <div class="meta-val">Rahmania Kumalasari, S.Kom., M.Kom.</div>
+            </div>
+          </div>
+
+          <div class="card meta-card">
+            <div class="meta-icon emerald" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 3v18M3 9h18"/></svg>
+            </div>
+            <div>
+              <div class="meta-label">Tools &amp; Cakupan Sistem</div>
+              <div class="meta-val">Figma · 105 Frame Interaktif (12 Modul)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section section-slate-dark">
+      <div class="container">
+        <div class="why-grid reveal">
+          <div>
+            <h2 class="why-title">Kenapa <span class="text-highlight">Cashieryn?</span></h2>
+            <p class="why-p">
+              Berdasarkan observasi lapangan pada empat sektor UMKM (kuliner angkringan, toko kosmetik, toko oli/ban, dan kedai kopi), pencatatan buku tulis manual membuat pemilik usaha kerap menombok selisih stok dan mencampur uang pribadi dengan kas laci toko.
+            </p>
+            <p class="why-p">
+              Melalui pemisahan hak akses PIN 4 digit antara <strong>Pemilik Usaha</strong> dan <strong>Kasir</strong>, Cashieryn menjaga kerahasiaan margin laba pemilik sekaligus memberikan antarmuka transaksi satu layar yang cepat dan bebas salah hitung bagi kasir.
+            </p>
+
+            <div class="team-box">
+              <h4>Tim Riset Kelompok 1 ("Jos Gandos") &amp; Kontribusi Anggota</h4>
+              <div class="team-list">
+                <div class="team-member">
+                  <strong>Muhammad Zidni Fahma N.</strong>
+                  <span>UI Kit Biru–Putih, High-Fidelity Prototype 105 Frame, Hak Akses PIN &amp; Pemisahan Dana</span>
+                </div>
+                <div class="team-member">
+                  <strong>Zaki Mirza</strong>
+                  <span>Riset Lapangan, Rumus Laba Kotor/Bersih Otomatis, &amp; Kalkulator Kembalian Kasir</span>
+                </div>
+                <div class="team-member">
+                  <strong>Wildhan</strong>
+                  <span>Wawancara UMKM, Alur Pemotongan Stok Real-Time, &amp; Rekapitulasi Selisih Harian</span>
+                </div>
+                <div class="team-member">
+                  <strong>Ilham Ridhofi</strong>
+                  <span>Observasi Responden, Affinity Clustering, &amp; Konsep Ringkasan Kas Akhir Shift</span>
+                </div>
+                <div class="team-member">
+                  <strong>Galang Surya</strong>
+                  <span>Competitive Analysis POS, Indikator Selisih Digital vs Fisik, &amp; Wireflow</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="goals-glass">
+            <h3>Design Goals</h3>
+            <div class="goal-item">
+              <div class="goal-badge b1" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              </div>
+              <div>
+                <h4>Speed &amp; Auto-Sync</h4>
+                <p>Transaksi Tunai, QRIS, dan Transfer tuntas dalam satu layar dengan kembalian otomatis dan pemotongan stok seketika.</p>
+              </div>
+            </div>
+
+            <div class="goal-item">
+              <div class="goal-badge b2" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              </div>
+              <div>
+                <h4>Role &amp; Fund Separation</h4>
+                <p>Memisahkan akses PIN Pemilik vs Kasir serta memisahkan pencatatan Dana Toko dari Uang Pribadi secara ketat.</p>
+              </div>
+            </div>
+
+            <div class="goal-item">
+              <div class="goal-badge b3" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
+              </div>
+              <div>
+                <h4>Inclusive UMKM Reporting</h4>
+                <p>Menyajikan laba kotor dan laba bersih otomatis berdasarkan selisih harga jual dan modal tanpa istilah akuntansi rumit.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. EMPATHIZE (Live Figma Kelompok 1 Embed Card + Metodologi & Key Insights — Exact Gonceng Layout!) -->
+  <section id="empathize" class="section">
+    <div class="container">
+      <div class="reveal">
+        <h2 class="section-title">1. Empathize</h2>
+        <p class="section-subtitle">
+          Menggali pengalaman, kebiasaan pencatatan, dan kendala harian empat pemilik serta pengelola UMKM melalui wawancara mendalam dan observasi langsung di lokasi usaha.
+        </p>
+      </div>
+
+      <!-- LIVE FIGMA BOARD EMBED (KELOMPOK-1-JOS-GANDOS, just like Gonceng's FigJam embed!) -->
+      <div class="card no-pad reveal">
+        <iframe
+          class="embed-frame"
+          style="height: 520px;"
+          loading="lazy"
+          title="Papan Riset Empathize & Design Thinking Kelompok 1 Jos Gandos di Figma"
+          src="https://embed.figma.com/design/g8fvB92a8wt4r4fq7ASH78/KELOMPOK-1-JOS-GANDOS?node-id=0-1&embed-host=share"
+          allowfullscreen
+        ></iframe>
+        <div class="artifact-caption">
+          <strong>Artefak 1.1 — Live Canvas Riset Design Thinking Kelompok 1 (Wawancara, Affinity Mapping, Persona, &amp; Competitor Analysis).</strong>
+          Gunakan <em>scroll/pinch</em> di dalam kanvas Figma di atas untuk menelusuri seluruh sticky notes asli kelompok, atau <a href="https://www.figma.com/design/g8fvB92a8wt4r4fq7ASH78/KELOMPOK-1-JOS-GANDOS?node-id=0-1&p=f" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary); font-weight:700;">buka langsung di Figma ↗</a>.
+        </div>
+      </div>
+
+      <div class="grid-2 reveal" style="margin-top: 2.25rem;">
+        <div class="card">
+          <span class="card-eyebrow">Metodologi Riset &amp; Responden (Disamarkan)</span>
+          <h3 style="margin-bottom: 1rem; color: var(--color-secondary);">Wawancara &amp; Observasi 4 Pelaku UMKM</h3>
+          <ul class="bullet-list">
+            <li><strong>Metode:</strong> Wawancara kontekstual &amp; observasi langsung aktivitas transaksi kasir, laci uang, dan buku stok harian.</li>
+            <li><strong>Responden 1 (Inisial AA, 19 th):</strong> Pemilik Usaha Angkringan (Ponorogo) — sering selisih antara sisa bahan baku malam hari dengan uang tunai di laci.</li>
+            <li><strong>Responden 2 (Inisial ID, 22 th):</strong> Pemilik Toko Kosmetik (Kab. Madiun) — kesulitan memantau ratusan SKU stok menipis &amp; perubahan harga modal.</li>
+            <li><strong>Responden 3 (Inisial SI, 19 th):</strong> Pengelola Toko Ban &amp; Oli (Magetan) — uang pembayaran nota distributor sering tercampur dengan uang pribadi pemilik.</li>
+            <li><strong>Responden 4 (Inisial TS, 41 th):</strong> Pemilik Kedai Kopi (Magetan) — butuh rekap penerimaan transparan per shift kasir tanpa harus menunggu di kedai.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <span class="card-eyebrow">Temuan Utama</span>
+          <h3 style="margin-bottom: 1rem; color: var(--color-secondary);">Key Interview Insights</h3>
+          <ul class="insight-list">
+            <li>
+              <strong>Selisih Kas &amp; Stok Akibat Buku Manual</strong>
+              Saat jam sibuk, transaksi tunai sering terlewat dicatat sehingga jumlah stok fisik dan uang laci tidak pernah klop di akhir hari.
+            </li>
+            <li>
+              <strong>Dana Operasional Tercampur Uang Pribadi</strong>
+              Pemilik kerap menalangi belanja restock dengan uang pribadi tanpa catatan terpisah sehingga tidak tahu apakah toko benar-benar untung.
+            </li>
+            <li>
+              <strong>Kebutuhan Laporan Laba Non-Akuntansi</strong>
+              Pelaku UMKM membutuhkan angka laba kotor &amp; laba bersih otomatis dari selisih harga jual dan modal beli tanpa istilah pembukuan yang rumit.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="phase-bridge reveal">
+        <strong>Transisi Empathize &rarr; Define:</strong> Seluruh catatan wawancara dari 4 responden di atas dikelompokkan ke dalam 5 klaster <em>Affinity Diagram</em> (Stok, Kas, Operasional, Laporan, dan Kepercayaan Tim) untuk merumuskan fokus masalah di fase <em>Define</em>.
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. DEFINE (Soft Sky-Blue Tint Band matching Gonceng Define + CJM) -->
+  <section id="define" class="section section-tint">
+    <div class="container">
+      <div class="reveal">
+        <h2 class="section-title">2. Define</h2>
+        <p class="section-subtitle">
+          Menyintesis klaster Affinity Mapping, User Persona, Customer Journey Map, serta celah kompetitor (MOKA POS, Kasir Pintar, Majoo) menjadi Rumusan Masalah dan pertanyaan How Might We.
+        </p>
+      </div>
+
+      <div class="grid-2 reveal">
+        <div class="card">
+          <span class="card-eyebrow">Problem Statement</span>
+          <p style="font-size: 1.08rem; font-weight: 600; color: var(--color-secondary); line-height: 1.75;">
+            “Pelaku UMKM membutuhkan sistem kasir digital yang otomatis memotong stok saat transaksi disimpan, memisahkan pencatatan dana operasional toko dari uang pribadi pemilik, menyajikan laporan laba kotor &amp; laba bersih otomatis berdasarkan selisih harga jual dan modal, serta menyediakan rekonsiliasi tutup kasir transparan agar pemilik usaha terhindar dari kerugian akibat selisih pencatatan manual.”
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="card-eyebrow">How Might We (HMW 7–10)</span>
+          <ol class="bullet-list" style="list-style: decimal;">
+            <li><strong>HMW 7:</strong> Bagaimana mencegah kerugian UMKM akibat selisih stok &amp; kas agar pemilik tidak perlu menombok dengan uang pribadi?</li>
+            <li><strong>HMW 8:</strong> Bagaimana menciptakan pencatatan kasir &amp; stok otomatis agar data barang dan uang selalu sinkron?</li>
+            <li><strong>HMW 9:</strong> Bagaimana menyajikan hak akses &amp; rekap shift secara transparan untuk menghilangkan saling curiga pemilik–kasir?</li>
+            <li><strong>HMW 10:</strong> Bagaimana menyajikan laporan laba bersih ringkas dari selisih harga jual &amp; modal tanpa keahlian akuntansi?</li>
+          </ol>
+          <p style="font-size: 0.82rem; color: var(--color-muted); margin-top: 0.75rem;">
+            *Nomor HMW 7–10 merujuk pada 4 rumusan HMW final terpilih pada papan sintesis Kelompok 1.
+          </p>
+        </div>
+      </div>
+
+      <div class="card reveal" style="margin-top: 2rem;">
+        <span class="card-eyebrow">Prioritas Masalah &amp; Celah Kompetitor</span>
+        <p style="color: var(--color-muted); margin-bottom: 1rem;">
+          Analisis terhadap <strong>MOKA POS, Kasir Pintar, dan Majoo</strong> menunjukkan aplikasi eksisting unggul di fitur enterprise, namun membebani UMKM mikro dengan biaya berlangganan dan menu akuntansi berlapis. Karena itu, Cashieryn memprioritaskan <strong>Top 3 Priorities</strong>:
+        </p>
+        <ul class="bullet-list">
+          <li><strong>1. Pemisahan Tegas Peran &amp; Dompet Dana:</strong> Kunci PIN berbeda untuk Pemilik vs Kasir, serta pemisahan tab <em>Dana Toko</em> vs <em>Uang Pribadi</em>.</li>
+          <li><strong>2. Kalkulasi Laba Otomatis Berbahasa Sederhana:</strong> Menampilkan langsung <em>Total Harga Jual &minus; Modal Beli (HPP) = Laba Kotor</em> dan <em>Laba Bersih</em>.</li>
+          <li><strong>3. Rekonsiliasi Fisik Akhir Shift:</strong> Pencocokan uang tunai laci vs sistem disertai kolom wajib alasan selisih sebelum sesi kasir ditutup.</li>
+        </ul>
+      </div>
+
+      <!-- Customer Journey Map (Wajib Panduan UAS B.3) -->
+      <div class="card no-pad reveal" style="margin-top: 2rem;">
+        <div style="padding: 1.5rem 1.75rem 0.75rem;">
+          <span class="card-eyebrow">Artefak 2.1 — Customer Journey Map (Perjalanan Harian Pelaku UMKM Sebelum Cashieryn)</span>
+        </div>
+        <div class="table-scroll">
+          <table class="clean-table">
+            <thead>
+              <tr>
+                <th>Tahapan</th>
+                <th>1. Buka Shift Kasir</th>
+                <th>2. Jam Transaksi Ramai</th>
+                <th>3. Belanja Operasional / Modal</th>
+                <th>4. Tutup Kasir Malam Hari</th>
+                <th>5. Evaluasi Untung Usaha</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Aktivitas</strong></td>
+                <td>Menyiapkan uang kembalian di laci secara lisan</td>
+                <td>Mencatat pesanan di kertas &amp; menghitung kembalian manual</td>
+                <td>Mengambil uang dari laci toko atau dompet pribadi pemilik</td>
+                <td>Menghitung lembar uang fisik di laci &amp; mencocokkan nota</td>
+                <td>Menjumlahkan nota penjualan &amp; belanja modal di akhir bulan</td>
+              </tr>
+              <tr>
+                <td><strong>Titik Kesulitan</strong></td>
+                <td>Tidak ada batas sesi antar kasir pagi &amp; malam</td>
+                <td>Antrean menumpuk, lupa catat stok keluar, salah kembalian</td>
+                <td>Uang pribadi pemilik tercampur ke arus kas operasional toko</td>
+                <td>Uang tunai kurang tetapi tidak tercatat alasannya</td>
+                <td>Sulit memisahkan modal barang (HPP) dari laba bersih riil</td>
+              </tr>
+              <tr>
+                <td><strong>Peluang Desain</strong></td>
+                <td>Login cepat <strong>PIN Kasir</strong> per Sesi (Sesi 1–3)</td>
+                <td><strong>Kasir 1 layar</strong> + potong stok &amp; kembalian otomatis</td>
+                <td>Segmen terpisah <strong>Dana Toko vs Uang Pribadi</strong></td>
+                <td><strong>Alert Selisih</strong> otomatis + wajib isi alasan &amp; hitung ulang</td>
+                <td>Kartu &amp; Laporan <strong>Laba Kotor/Bersih Otomatis</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="artifact-caption">
+          <strong>Keterkaitan Define &rarr; Ideate:</strong> Lima peluang desain pada baris terbawah Customer Journey Map menjadi pemicu langsung sesi Brainstorming &amp; Dot Voting pada tahap Ideate.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. IDEATE (Gonceng signature stacked Live Figma Embed blocks + Dot Voting + IA!) -->
+  <section id="ideate" class="section">
+    <div class="container">
+      <div class="reveal">
+        <h2 class="section-title">3. Ideate</h2>
+        <p class="section-subtitle">
+          Proses eksplorasi dan seleksi 20 gagasan solusi bersama Kelompok 1 hingga diterjemahkan menjadi Arsitektur Informasi, Wireflow, dan UI Kit Cashieryn langsung dari kanvas Figma.
+        </p>
+      </div>
+
+      <!-- Stacked Block 1: Galeri Sketsa Brainstorming Kelompok 1 + Dot Voting -->
+      <div class="reveal" style="margin-bottom: 4rem;">
+        <h3 style="font-size: 1.75rem; color: var(--color-secondary); margin-bottom: 1rem;">Brainstorming Sketsa Layar &amp; Dot Voting Kelompok 1</h3>
+        <div class="card no-pad">
+          <div class="sketch-gallery-wrap">
+            <p style="font-size: 0.9rem; color: var(--color-muted); margin-bottom: 1.15rem;">
+              Dokumentasi <strong>11 lembar sketsa tangan asli</strong> hasil sesi Brainstorming seluruh anggota Kelompok 1 (klik gambar mana saja untuk memperbesar).
+            </p>
+            <div class="sketch-grid">
+              <button type="button" class="sketch-card" data-lightbox="assets/brainstorming/01-zidni-laporan-dan-dana.jpg" data-caption="Brainstorming — Muhammad Zidni (254311042): Laporan Tahunan, Laporan Laba Rugi, & Manajemen Dana Operasional.">
+                <div class="sketch-thumb"><img src="assets/brainstorming/01-zidni-laporan-dan-dana.jpg" alt="Sketsa Brainstorming Zidni — Laporan Tahunan, Laba Rugi, dan Manajemen Dana" loading="lazy" /></div>
+                <div class="sketch-meta"><strong>Muhammad Zidni</strong><span>Laporan Tahunan, Laba Rugi &amp; Dana</span></div>
+              </button>
+
+              <button type="button" class="sketch-card" data-lightbox="assets/brainstorming/02-galang-dashboard-transaksi.jpg" data-caption="Brainstorming — Galang Surya Prasetyo (1/3): Sketsa Dashboard Usaha & Layar Transaksi Keranjang.">
+                <div class="sketch-thumb"><img src="assets/brainstorming/02-galang-dashboard-transaksi.jpg" alt="Sketsa Brainstorming Galang — Dashboard dan Transaksi" loading="lazy" /></div>
+                <div class="sketch-meta"><strong>Galang Surya (1/3)</strong><span>Dashboard &amp; Transaksi Keranjang</span></div>
+              </button>
+
+              <button type="button" class="sketch-card" data-lightbox="assets/brainstorming/03-galang-laporan-pengeluaran.jpg" data-caption="Brainstorming — Galang Surya Prasetyo (2/3): Sketsa Laporan Laba & Catatan Pengeluaran Operasional/Pribadi.">
+                <div class="sketch-thumb"><img src="assets/brainstorming/03-galang-laporan-pengeluaran.jpg" alt="Sketsa Brainstorming Galang — Laporan Laba dan Pengeluaran" loading="lazy" /></div>
+                <div class="sketch-meta"><strong>Galang Surya (2/3)</strong><span>Laporan Laba &amp; Catatan Pengeluaran</span></div>
+              </button>
+
+              <button type="button" class="sketch-card" data-lightbox="assets/brainstorming/04-galang-tutup-kasir.jpg" data-caption="Brainstorming — Galang Surya Prasetyo (3/3): Iterasi Dashboard, Transaksi, & Rekonsiliasi Tutup Kasir.">
+                <div class="sketch-thumb"><img src="assets/brainstorming/04-galang-tutup-kasir.jpg" alt="Sketsa Brainstorming Galang — Tutup Kasir" loading="lazy" /></div>
+                <div class="sketch-meta"><strong>Galang Surya (3/3)</strong><span>Iterasi Layout &amp; Tutup Kasir</span></div>
+              </button>
+
+              <button type="button" class="sketch-card" data-lightbox="assets/brainstorming/05-ilham-dashboard-role-pin.jpg" data-caption="Brainstorming — Ilham Ridhofi (1/3): Sketsa Dashboard Persentase Harian/Bulanan/Tahunan & Login Role PIN.">
+                <div class="sketch-thumb"><img src="assets/brainstorming/05-ilham-dashboard-role-pin.jpg" alt="Sketsa Brainstorming Ilham — Dashboard dan Login Role PIN" loading="lazy" /></div>
+                <div class="sketch-meta"><strong>Ilham Ridhofi (1/3)</strong><span>Dashboard &amp; Login Role PIN</span></div>
+              </button>
+
+              <button type="button" class="sketch-card" data-lightbox="assets/brainstorming/06-ilham-laporan-rekap-kasir.jpg" data-caption="Brainstorming — Ilham Ridhofi (2/3): Sketsa Laporan Laba Bersih/Kotor, Rekapitulasi Selisih, & Kasir.">
+                <div class="sketch-thumb"><img src="assets/brainstorming/06-ilham-laporan-rekap-kasir.jpg" alt="Sketsa Brainstorming Ilham — Laporan, Rekapitulasi, dan Kasir" loading="lazy" /></div>
+                <div class="sketch-meta"><strong>Ilham Ridhofi (2/3)</strong><span>Laporan Laba, Rekap Selisih &amp; Kasir</span></div>
+              </button>
+
+              <button type="button" class="sketch-card" data-lightbox="assets/brainstorming/07-ilham-riwayat-dana-barang.jpg" data-caption="Brainstorming — Ilham Ridhofi (3/3): Sketsa Riwayat Kasir, Mode Pribadi/Toko, & Peringatan Barang Kedaluwarsa.">
+                <div class="sketch-thumb"><img src="assets/brainstorming/07-ilham-riwayat-dana-barang.jpg" alt="Sketsa Brainstorming Ilham — Riwayat Kasir, Mode Dana, dan Barang" loading="lazy" /></div>
+                <div class="sketch-meta"><strong>Ilham Ridhofi (3/3)</strong><span>Riwayat, Mode Dana &amp; Stok Barang</span></div>
+              </button>
+
+              <button type="button" class="sketch-card" data-lightbox="assets/brainstorming/08-wildhan-dashboard-kasir.jpg" data-caption="Brainstorming — Al-Latif Wildhan Ananta (1/2): Sketsa Dashboard Total Omzet/Pengeluaran & Kasir Scan Barcode.">
+                <div class="sketch-thumb"><img src="assets/brainstorming/08-wildhan-dashboard-kasir.jpg" alt="Sketsa Brainstorming Wildhan — Dashboard dan Kasir" loading="lazy" /></div>
+                <div class="sketch-meta"><strong>Wildhan Ananta (1/2)</strong><span>Dashboard &amp; Kasir Scan Barcode</span></div>
+              </button>
+
+              <button type="button" class="sketch-card" data-lightbox="assets/brainstorming/09-wildhan-riwayat-dana-laporan.jpg" data-caption="Brainstorming — Al-Latif Wildhan Ananta (2/2): Sketsa Riwayat per Sesi, Pencatatan Dana Operasional, & Laporan Ringkas.">
+                <div class="sketch-thumb"><img src="assets/brainstorming/09-wildhan-riwayat-dana-laporan.jpg" alt="Sketsa Brainstorming Wildhan — Riwayat, Dana Operasional, dan Laporan" loading="lazy" /></div>
+                <div class="sketch-meta"><strong>Wildhan Ananta (2/2)</strong><span>Riwayat Sesi, Dana &amp; Laporan HPP</span></div>
+              </button>
+
+              <button type="button" class="sketch-card" data-lightbox="assets/brainstorming/10-zaki-pin-stok-tutup-kasir.jpg" data-caption="Brainstorming — Zaki Mirza (1/2): Sketsa Login PIN Pemilik/Karyawan, Stok, Peringatan Tutup Kasir, & Rekapitulasi.">
+                <div class="sketch-thumb"><img src="assets/brainstorming/10-zaki-pin-stok-tutup-kasir.jpg" alt="Sketsa Brainstorming Zaki Mirza — PIN, Stok, Tutup Kasir, dan Rekapitulasi" loading="lazy" /></div>
+                <div class="sketch-meta"><strong>Zaki Mirza (1/2)</strong><span>PIN Akses, Stok &amp; Peringatan Tutup</span></div>
+              </button>
+
+              <button type="button" class="sketch-card" data-lightbox="assets/brainstorming/11-zaki-transaksi-riwayat-dasbor.jpg" data-caption="Brainstorming — Zaki Mirza (2/2): Sketsa Transaksi Keranjang, Riwayat Tunai/Non-Tunai Sesi 1–3, & Dashboard Laba.">
+                <div class="sketch-thumb"><img src="assets/brainstorming/11-zaki-transaksi-riwayat-dasbor.jpg" alt="Sketsa Brainstorming Zaki Mirza — Transaksi, Riwayat, dan Dashboard" loading="lazy" /></div>
+                <div class="sketch-meta"><strong>Zaki Mirza (2/2)</strong><span>Transaksi, Riwayat Sesi &amp; Dasbor</span></div>
+              </button>
+            </div>
+          </div>
+          <div class="table-scroll" style="border-top: 1px solid var(--color-border);">
+            <table class="clean-table">
+              <thead>
+                <tr>
+                  <th>Hasil Seleksi Ide Diskusi Kelompok 1 (20 Sticky Notes)</th>
+                  <th>Pengusul</th>
+                  <th>Dot Voting</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Hak akses terpisah PIN Pemilik Usaha &amp; PIN Kasir</strong></td>
+                  <td>Zidni Fahma</td>
+                  <td><span class="dot-pill"><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i></span> <strong>4 suara</strong></td>
+                  <td><span class="status-badge ok">MVP Kuadran 1</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Pencatatan Dana Operasional Toko terpisah dari Uang Pribadi</strong></td>
+                  <td>Zidni Fahma</td>
+                  <td><span class="dot-pill"><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i></span> <strong>4 suara</strong></td>
+                  <td><span class="status-badge ok">MVP Kuadran 1</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Kasir sederhana + potong stok real-time + kalkulator kembalian &amp; rekap selisih shift</strong></td>
+                  <td>Wildhan, Zaki, Galang, Ilham</td>
+                  <td><span class="dot-pill"><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot"></i></span> <strong>3 suara</strong></td>
+                  <td><span class="status-badge ok">MVP Kuadran 1</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Dasbor harian &amp; laporan laba kotor/bersih otomatis (harga jual &minus; modal)</strong></td>
+                  <td>Zaki Mirza</td>
+                  <td><span class="dot-pill"><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot"></i></span> <strong>3 suara</strong></td>
+                  <td><span class="status-badge ok">MVP Kuadran 1</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Cetak nota fisik Bluetooth, analisis slow-moving, &amp; log audit trail</strong></td>
+                  <td>Wildhan, Galang, Ilham</td>
+                  <td><span class="dot-pill"><i class="dot on"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i></span> <strong>1 suara</strong></td>
+                  <td><span class="status-badge plan">Usulan Fase 2</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="artifact-caption">
+            <strong>Artefak 3.1 — Brainstorming, Dot Voting (15 Suara), Prioritization Matrix, &amp; Wireflow 41+ Layar Kelompok 1.</strong> Seluruh 10 sticky notes di kuadran <em>High Impact – Low Effort</em> terpilih untuk dibangun penuh di prototipe.
+          </div>
+        </div>
+      </div>
+
+      <!-- Stacked Block 2: Information Architecture -->
+      <div class="reveal" style="margin-bottom: 4rem;">
+        <h3 style="font-size: 1.75rem; color: var(--color-secondary); margin-bottom: 1rem;">Information Architecture (IA)</h3>
+        <div class="card no-pad">
+          <div class="ia-tree">
+            <div class="ia-root-row">
+              <div class="ia-pill">01.01 · On Boarding</div>
+              <span>&rarr;</span>
+              <div class="ia-pill sub">01.02–01.08 · Registrasi &amp; Login Akun Toko</div>
+              <span>&rarr;</span>
+              <div class="ia-pill">Gerbang Pemilihan Peran (PIN 4 Digit)</div>
+            </div>
+
+            <div class="ia-branches">
+              <div class="ia-branch">
+                <div class="ia-branch-head">Akses Pemilik Usaha (02 · PIN Pemilik &rarr; 4 Menu Utama)</div>
+                <div class="ia-node-list">
+                  <div class="ia-node">
+                    <strong>04.01 · Beranda (Dasbor Usaha)</strong>
+                    <span>Omzet harian, Pengeluaran, Stok menipis, Grafik 7 hari, &amp; Kartu Laba Otomatis (Jual &minus; Modal).</span>
+                  </div>
+                  <div class="ia-node">
+                    <strong>04.02–04.10 · Laporan Laba &amp; Laporan Keuangan</strong>
+                    <span>Filter Hari/Minggu/Bulan, Tabel Laba per Barang, Arus Kas Bulanan/Tahunan, Pop-up Unduh PDF &amp; Bagikan.</span>
+                  </div>
+                  <div class="ia-node">
+                    <strong>05 &amp; 06 · Dana Operasional (Dana Toko vs Uang Pribadi)</strong>
+                    <span>Chip Listrik/Gaji/Restock/Lainnya, Tambah Modal Uang Pribadi terpisah, Edit/Hapus, &amp; Notifikasi Simpan.</span>
+                  </div>
+                  <div class="ia-node">
+                    <strong>07, 08, 09 · Pengaturan, Kelola Kasir &amp; Ganti Kasir Aktif</strong>
+                    <span>Profil &amp; Ganti Logo Toko, Validasi Password, Tambah/Edit/Nonaktifkan Kasir, &amp; Pindah Sesi Kasir.</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ia-branch cashier">
+                <div class="ia-branch-head">Akses Kasir Toko (03 · PIN Kasir + Pop-up Info Lupa PIN)</div>
+                <div class="ia-node-list">
+                  <div class="ia-node">
+                    <strong>10.01–10.24 · Transaksi &amp; Keranjang Kasir</strong>
+                    <span>Pop-up Cari Katalog &amp; Scan Barcode, Tambah Manual, Edit, Pop-up Hapus Barang, Tunai/QRIS/Transfer, Pop-up Uang Kurang, &amp; Simpan Transaksi.</span>
+                  </div>
+                  <div class="ia-node">
+                    <strong>11.01–11.16 · Riwayat Kas per Sesi</strong>
+                    <span>Filter Hari Ini/Kemarin/Kalender (validasi tanggal mendatang), Sesi 1–3, Tunai vs Non-Tunai, &amp; Notifikasi Unduh Rekap Sesi.</span>
+                  </div>
+                  <div class="ia-node">
+                    <strong>12.01–12.04 · Tutup Kasir &amp; Rekonsiliasi Shift</strong>
+                    <span>Rekap sistem vs input uang fisik laci, Pop-up Hitung Ulang, deteksi selisih otomatis, wajib alasan selisih, &amp; ringkasan sesi ditutup.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="artifact-caption">
+            <strong>Artefak 3.2 — Arsitektur Informasi Dual-Peran Cashieryn (12 Modul · 105 Frame).</strong> Dirancang untuk mencegah campur aduk wewenang antara kasir operasional dan pemilik usaha.
+          </div>
+        </div>
+      </div>
+
+      <!-- Stacked Block 3: Live Canvas High-Fidelity 105 Frame per Modul (Interactive Node Jumper!) -->
+      <div class="reveal" style="margin-bottom: 4rem;">
+        <h3 style="font-size: 1.75rem; color: var(--color-secondary); margin-bottom: 1rem;">Arsitektur Layar &amp; Modul High-Fidelity (Live dari Figma Pribadi)</h3>
+        <div class="card no-pad">
+          <div class="view-switcher">
+            <div class="tab-group">
+              <button type="button" class="tab-btn active" data-figma-node="188-243">04 · Dasbor &amp; Laba Otomatis</button>
+              <button type="button" class="tab-btn" data-figma-node="188-244">05–06 · Dana Toko &amp; Pribadi</button>
+              <button type="button" class="tab-btn" data-figma-node="188-249">10 · Kasir &amp; Pop-up Validasi</button>
+              <button type="button" class="tab-btn" data-figma-node="188-254">11–12 · Riwayat &amp; Tutup Shift</button>
+              <button type="button" class="tab-btn" data-figma-node="28-113">Semua 12 Modul (105 Frame)</button>
+            </div>
+          </div>
+          <iframe
+            id="live-canvas-embed"
+            class="embed-frame"
+            style="height: 480px;"
+            loading="lazy"
+            title="Kanvas Live Modul Cashieryn di Figma"
+            src="https://embed.figma.com/design/CLqol2wwkQ0I2tN4CburuG/254311042_Muhammad-Zidni-Fahma-Nabbaha?node-id=188-243&embed-host=share"
+            allowfullscreen
+          ></iframe>
+          <div class="artifact-caption">
+            <strong>Artefak 3.3 — Kanvas Desain Live Figma (Selalu Tersinkron Otomatis dengan Perubahan Terbaru di Figma).</strong> Klik tombol modul di atas untuk melompat langsung ke Section Dasbor Laba Otomatis, Dana Toko, atau Kasir di kanvas Figma.
+          </div>
+        </div>
+      </div>
+
+      <!-- Stacked Block 4: Live UI Kit & Design System Embed -->
+      <div class="reveal">
+        <h3 style="font-size: 1.75rem; color: var(--color-secondary); margin-bottom: 1rem;">UI Kit &amp; Design System</h3>
+        <div class="card no-pad">
+          <iframe
+            class="embed-frame"
+            style="height: 460px;"
+            loading="lazy"
+            title="UI Kit Cashieryn Live di Figma"
+            src="https://embed.figma.com/design/CLqol2wwkQ0I2tN4CburuG/254311042_Muhammad-Zidni-Fahma-Nabbaha?node-id=57-117&embed-host=share"
+            allowfullscreen
+          ></iframe>
+          <div class="artifact-caption">
+            <strong>Artefak 3.4 — UI Kit Cashieryn Live (Node <code>57:117</code>).</strong> Memuat Variable Collection warna (<code>Blue 50–800</code>, <code>Navy 900</code>, <code>Success</code>, <code>Danger</code>), Text Styles (<em>Plus Jakarta Sans</em> &amp; <em>Inter</em>), serta komponen tombol/input setinggi <strong>48 px</strong>.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PROTOTYPE (Full-bleed Deep Navy Band matching Gonceng + Scenario Rationale + Live Figma Proto) -->
+  <section id="prototype" class="section section-dark-navy">
+    <div class="container">
+      <div class="reveal">
+        <h2 class="section-title light">4. Prototype</h2>
+        <p class="section-subtitle light">
+          Coba langsung prototipe interaktif <strong>105 frame</strong> bebas tombol mati:
+          <span class="text-highlight" style="font-weight: 700;">On Boarding, Registrasi/Login Toko, PIN Pemilik &amp; Kasir, Dasbor &amp; Laba Otomatis, Dana Toko vs Uang Pribadi, Transaksi Kasir, Riwayat Sesi, hingga Tutup Kasir.</span>
+        </p>
+      </div>
+
+      <!-- Interactive Main Scenario Walkthrough + Design Rationale (Wajib Panduan UAS B.5) -->
+      <div class="scenario-box reveal">
+        <span class="card-eyebrow" style="color: var(--color-highlight); margin-bottom: 0.3rem;">Skenario Utama &amp; Alasan Keputusan Desain (Panduan B.5)</span>
+        <h3 style="font-size: 1.45rem; font-weight: 800; color: #FFFFFF;">Urutan Layar Inti &amp; Rasionalitas Desain Cashieryn</h3>
+        <div class="scenario-steps-nav" id="scenario-steps-nav" aria-label="Pilih tahapan skenario"></div>
+
+        <div class="scenario-stage">
+          <button type="button" class="scenario-phone" id="scenario-phone-btn" data-lightbox="assets/hero-1-dasbor.svg" data-caption="Pratinjau Layar Skenario Utama Cashieryn">
+            <img id="scenario-img" src="assets/hero-1-dasbor.svg" alt="Pratinjau layar skenario utama" />
+          </button>
+          <div class="scenario-info">
+            <span id="scenario-code" style="display:inline-block; font-size:0.84rem; font-weight:700; color:var(--color-highlight); margin-bottom:0.35rem;"></span>
+            <h4 id="scenario-title"></h4>
+            <p id="scenario-desc"></p>
+            <div class="rationale-callout" id="scenario-rationale"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- LIVE INTERACTIVE FIGMA PROTOTYPE EMBED -->
+      <div class="proto-embed-card reveal">
+        <iframe
+          title="Prototipe Interaktif Cashieryn 105 Frame di Figma"
+          loading="lazy"
+          src="https://embed.figma.com/proto/CLqol2wwkQ0I2tN4CburuG/254311042_Muhammad-Zidni-Fahma-Nabbaha?node-id=124-257&starting-point-node-id=124%3A257&scaling=scale-down&content-scaling=fixed&show-proto-sidebar=0&embed-host=share"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+      <div class="reveal" style="margin-top: 2.5rem; display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <a href="https://www.figma.com/proto/CLqol2wwkQ0I2tN4CburuG/254311042_Muhammad-Zidni-Fahma-Nabbaha?node-id=124-257&starting-point-node-id=124%3A257&scaling=scale-down&content-scaling=fixed" target="_blank" rel="noopener noreferrer" class="btn btn-primary-hero">
+          Buka di Figma (Full Screen) ↗
+        </a>
+        <a href="https://www.figma.com/design/CLqol2wwkQ0I2tN4CburuG/254311042_Muhammad-Zidni-Fahma-Nabbaha?node-id=28-113&p=f" target="_blank" rel="noopener noreferrer" class="btn btn-glass-hero">
+          Lihat File Desain 105 Frame ↗
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. TEST -->
+  <section id="test" class="section">
+    <div class="container">
+      <div class="reveal">
+        <h2 class="section-title">5. Test</h2>
+        <p class="section-subtitle">
+          Belum ada karena belum dilakukan test kepada user atau pengguna.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. REFLEKSI & CREATOR PROFILE -->
+  <section id="refleksi" class="section creator-section">
+    <div class="container">
+      <div class="reveal">
+        <h2 class="section-title">6. Refleksi &amp; Hasil Akhir</h2>
+        <p class="section-subtitle">
+          Rangkuman hasil akhir perancangan, pembelajaran utama dari pendekatan Design Thinking, dan contoh keputusan desain yang berubah setelah pengujian.
+        </p>
+      </div>
+
+      <div class="grid-3 reveal" style="margin-bottom: 4rem;">
+        <div class="card">
+          <span class="card-eyebrow">01 · Ringkasan Hasil</span>
+          <h3 style="color: var(--color-secondary); font-size: 1.18rem; margin-bottom: 0.6rem;">105 Frame Interaktif &amp; 0 Jalan Buntu</h3>
+          <p style="font-size: 0.93rem; color: var(--color-muted);">
+            Seluruh 10 fitur prioritas MVP dari matriks Kelompok 1 berhasil diwujudkan dalam 12 modul terintegrasi berstandar UI Kit biru–putih dengan area sentuh minimal 44&times;44 px.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="card-eyebrow">02 · Pelajaran yang Diperoleh</span>
+          <h3 style="color: var(--color-secondary); font-size: 1.18rem; margin-bottom: 0.6rem;">Umpan Balik Sistem Membangun Rasa Aman</h3>
+          <p style="font-size: 0.93rem; color: var(--color-muted);">
+            Bagi pelaku UMKM yang mengelola uang tunai harian, kejelasan bahasa non-akuntansi dan konfirmasi visual setiap selesai menyimpan data jauh lebih krusial daripada fitur kompleks.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="card-eyebrow">03 · Perubahan Keputusan Desain</span>
+          <h3 style="color: var(--color-secondary); font-size: 1.18rem; margin-bottom: 0.6rem;">Penambahan Pop-up Proteksi &amp; Laba di Dasbor</h3>
+          <p style="font-size: 0.93rem; color: var(--color-muted);">
+            Dari evaluasi pengujian, tombol Simpan pada kondisi uang kurang diubah agar memunculkan pop-up rincian kekurangan Rp 17.000, tombol Hapus diberi modal konfirmasi Batal/Hapus, dan ringkasan Laba Otomatis dihadirkan langsung di Dasbor.
+          </p>
+        </div>
+      </div>
+
+      <!-- Creator Profile Glass Card (Gonceng Signature) -->
+      <div class="reveal">
+        <h2 class="section-title">Creator Profile</h2>
+        <div class="card creator-card" style="margin-top: 2rem;">
+          <div class="creator-avatar">
+            <img src="assets/creator-photo.png" alt="Muhammad Zidni Fahma Nabbaha" />
+          </div>
+          <div>
+            <h3 style="font-size: clamp(1.45rem, 3vw, 1.95rem); font-weight: 800; color: var(--color-secondary);">
+              Muhammad Zidni Fahma Nabbaha
+            </h3>
+            <p style="font-size: 1rem; color: var(--color-muted); margin-top: 0.25rem;">
+              NIM <strong>254311042</strong> · Kelas <strong>TRPL 3B</strong> · Teknologi Rekayasa Perangkat Lunak<br />
+              Jurusan Teknik — <strong>Politeknik Negeri Madiun</strong>
+            </p>
+            <div class="creator-socials">
+              <a href="https://www.figma.com/proto/CLqol2wwkQ0I2tN4CburuG/254311042_Muhammad-Zidni-Fahma-Nabbaha?node-id=124-257&starting-point-node-id=124%3A257&scaling=scale-down&content-scaling=fixed" target="_blank" rel="noopener noreferrer" class="social-pill proto">
+                ▶ Coba Prototype Live
+              </a>
+              <a href="https://www.figma.com/design/CLqol2wwkQ0I2tN4CburuG/254311042_Muhammad-Zidni-Fahma-Nabbaha?node-id=28-113&p=f" target="_blank" rel="noopener noreferrer" class="social-pill figma">
+                ✦ Figma Pribadi (105 Frame)
+              </a>
+              <a href="https://www.figma.com/design/g8fvB92a8wt4r4fq7ASH78/KELOMPOK-1-JOS-GANDOS?node-id=0-1&p=f" target="_blank" rel="noopener noreferrer" class="social-pill group">
+                ❖ Figma Riset Kelompok 1
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER WITH OVERSIZED CLIPPED WATERMARK (Gonceng Signature) -->
+  <footer class="site-footer">
+    <p class="footer-credit">Designed by <strong>Muhammad Zidni Fahma Nabbaha</strong> (254311042)</p>
+    <p class="footer-sub">Proyek UAS Perancangan UI/UX · Dosen Pengampu: Rahmania Kumalasari, S.Kom., M.Kom. · Politeknik Negeri Madiun</p>
+    <div class="footer-watermark" aria-hidden="true">Cashieryn</div>
+  </footer>
+
+  <!-- LIGHTBOX ZOOM MODAL -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau gambar diperbesar" hidden>
+    <div class="lightbox-box">
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <div class="lightbox-footer">
+        <span class="lightbox-caption" id="lightbox-caption"></span>
+        <div class="lb-controls">
+          <button type="button" class="lb-btn" id="lb-zoom-out" aria-label="Perkecil">−</button>
+          <span id="lb-zoom-pct" style="font-size: 0.85rem; font-weight: 700; min-width: 46px; text-align: center;">100%</span>
+          <button type="button" class="lb-btn" id="lb-zoom-in" aria-label="Perbesar">+</button>
+          <button type="button" class="lb-btn" id="lb-reset">Reset</button>
+          <button type="button" class="lb-btn close" id="lb-close">Tutup (ESC)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
