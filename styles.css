@@ -1437,16 +1437,16 @@ button {
 .sketch-selected-wrap {
   padding: 1.5rem 1.75rem 1.75rem;
   border-top: 1px solid var(--color-border);
-  background: #F0FDF4;
+  background: linear-gradient(180deg, #F8FBFF 0%, #FFFFFF 100%);
 }
 
 .sketch-card.selected {
-  border-color: #86EFAC;
+  border-color: var(--color-border);
 }
 
 .sketch-card.selected:hover {
-  border-color: #16A34A;
-  box-shadow: 0 14px 28px -10px rgba(22, 163, 74, 0.22);
+  border-color: var(--color-primary);
+  box-shadow: 0 14px 28px -10px rgba(29, 78, 216, 0.22);
 }
 
 .sketch-badge {
@@ -1454,8 +1454,8 @@ button {
   align-self: flex-start;
   font-size: 0.7rem !important;
   font-weight: 700;
-  color: #15803D !important;
-  background: #DCFCE7;
+  color: var(--color-primary) !important;
+  background: #EFF6FF;
   padding: 0.14rem 0.55rem;
   border-radius: 99px;
   margin-bottom: 0.2rem;
@@ -1607,6 +1607,69 @@ button {
 @media (max-width: 900px) {
   .test-stat-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* =========================================================
+   IA 3-ROLE SUMMARY CARDS (UNDER ARSITEKTUR INFORMASI)
+   ========================================================= */
+.ia-role-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.35rem;
+  margin-bottom: 1.75rem;
+}
+
+.ia-role-card {
+  padding: 1.65rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.ia-role-badge {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--color-primary);
+  background: #EFF6FF;
+  padding: 0.3rem 0.75rem;
+  border-radius: 99px;
+  margin-bottom: 0.9rem;
+}
+
+.ia-role-card h4 {
+  font-size: 1.12rem;
+  font-weight: 800;
+  color: var(--color-secondary);
+  margin: 0 0 1rem;
+}
+
+.ia-role-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.ia-role-list li {
+  padding-left: 0.85rem;
+  border-left: 2.5px solid var(--color-primary);
+  font-size: 0.88rem;
+  color: var(--color-muted);
+  line-height: 1.5;
+}
+
+.ia-role-list li strong {
+  color: var(--color-secondary);
+}
+
+@media (max-width: 900px) {
+  .ia-role-grid {
+    grid-template-columns: 1fr;
   }
 }
 
